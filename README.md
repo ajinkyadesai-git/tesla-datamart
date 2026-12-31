@@ -1,5 +1,7 @@
 # Tesla Supply DataMart (public data)
 
+**Live dashboard:** https://tesla-datamart.streamlit.app/ (free hosting; if it's asleep, click wake up and give it about 30 seconds)
+
 A small, production-style **business DataMart** built on Tesla's public production and delivery figures.
 It does three things a Material Planning DataMart has to do well:
 

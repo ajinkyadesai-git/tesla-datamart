@@ -20,7 +20,7 @@ Record with QuickTime (File > New Screen Recording), browser at 110% zoom, no mu
 1. **Ian DeSmit (Tesla recruiter), in the Jan 4 follow-up email.** Strongest channel. Keep it short:
    > Hi Ian, following up on my applications for Data Engineer (Inventory & Business DataMart), Manufacturing Quality and 287110.
    > To show how I'd approach the DataMart role, I built a small version on Tesla's public production data: it reconciles
-   > every quarterly total to source and handles reporting-schema changes. 45-second demo: [link]. Repo: [link].
+   > every quarterly total to source and handles reporting-schema changes. Live dashboard: https://tesla-datamart.streamlit.app/ . Repo: https://github.com/ajinkyadesai-git/tesla-datamart .
    > Happy to walk through it anytime.
 2. **LinkedIn post** (Tesla recruiters and data people live there). Draft:
    > Over the break I built a mini Inventory & Business DataMart on Tesla's public production and delivery data.

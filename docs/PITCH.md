@@ -17,11 +17,13 @@ Record with QuickTime (File > New Screen Recording), browser at 110% zoom, no mu
 | 35-45s | Code: `int_figures_segment_mapped.sql` CASE block | "When Tesla renamed 'Model S/X' to 'Other Models', the trend didn't break. That's the job." |
 
 ## Where to send it (in this order)
-1. **Ian DeSmit (Tesla recruiter), in the Jan 4 follow-up email.** Strongest channel. Keep it short:
-   > Hi Ian, following up on my applications for Data Engineer (Inventory & Business DataMart), Manufacturing Quality and 287110.
-   > To show how I'd approach the DataMart role, I built a small version on Tesla's public production data: it reconciles
-   > every quarterly total to source and handles reporting-schema changes. Live dashboard: https://tesla-datamart.streamlit.app/ . Repo: https://github.com/ajinkyadesai-git/tesla-datamart .
-   > Happy to walk through it anytime.
+1. **Ian DeSmit (Tesla recruiter for Data Analyst, Residential Energy 292862), in the Jan 4 follow-up email.** Follow up on HIS role only; the DataMart is proof of SQL and reconciliation skill. Keep it short:
+   > Hi Ian, hope you had a good break. Following up on the Data Analyst, Residential Energy role (292862) after my AI screen.
+   > Over the holidays I built a small project on Tesla's public production and delivery data: SQL models that reconcile
+   > every quarterly total to the filings and flag data-quality gaps, with a live dashboard: https://tesla-datamart.streamlit.app/ .
+   > Happy to walk through it, and I'd love to hear about next steps whenever you have an update.
+   - Ask about the Data Engineer (Inventory & Business DataMart, 293296) role only if he replies warmly, e.g.
+     "I also applied to the Inventory DataMart DE role. If you know who recruits for it, I'd be grateful for a pointer."
 2. **LinkedIn post** (Tesla recruiters and data people live there). Draft:
    > Over the break I built a mini Inventory & Business DataMart on Tesla's public production and delivery data.
    > What it does: 94 of 94 quarterly totals reconcile to source on every run; it survived Tesla renaming

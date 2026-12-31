@@ -1,0 +1,7 @@
+tesla_datamart:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "tesla_datamart.duckdb"
+      threads: 4

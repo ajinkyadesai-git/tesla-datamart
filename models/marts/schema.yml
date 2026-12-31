@@ -1,0 +1,37 @@
+version: 2
+models:
+  - name: fct_quarterly_supply
+    description: One row per quarter and segment (Total, Model 3/Y, Other Models), latest published figures.
+    tests:
+      - dbt_utils_unique_combo:
+          columns: [quarter_label, segment]
+    columns:
+      - name: segment
+        tests:
+          - accepted_values:
+              values: ['Total', 'Model 3/Y', 'Other Models']
+  - name: mart_inventory_kpis
+    description: Company-level production vs delivery KPIs (2020 onward) with inventory proxies.
+    columns:
+      - name: quarter_label
+        tests: [unique, not_null]
+      - name: units_produced
+        tests: [not_null]
+      - name: units_delivered
+        tests: [not_null]
+  - name: mart_restatement_audit
+    description: Figures whose first-reported value was later restated.
+  - name: rpt_reconciliation
+    description: Mart totals vs raw source totals per quarter and measure.
+    columns:
+      - name: status
+        tests:
+          - accepted_values:
+              values: ['MATCH']
+  - name: rpt_segment_total_gaps
+    description: Quarters where segment figures do not add up to the total, each with an explanation.
+    columns:
+      - name: explanation
+        tests:
+          - accepted_values:
+              values: ['Segment figures only published rounded; Total later restated exactly']

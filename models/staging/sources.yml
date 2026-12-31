@@ -1,0 +1,7 @@
+version: 2
+seeds:
+  - name: raw_tesla_reported_figures
+    description: >
+      Every production and delivery figure Tesla has published, one row per quarter, measure,
+      model group and filing, including first-reported (rounded) figures and later exact restatements.
+      Source: Tesla filings on SEC EDGAR, compiled by datahub.io (core/tesla-deliveries, public-domain facts).

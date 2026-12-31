@@ -1,0 +1,12 @@
+version: 2
+models:
+  - name: stg_reported_figures
+    columns:
+      - name: measure
+        tests:
+          - accepted_values:
+              values: ['production', 'deliveries']
+      - name: units
+        tests: [not_null]
+      - name: filed_date
+        tests: [not_null]

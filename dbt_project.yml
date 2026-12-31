@@ -1,0 +1,35 @@
+name: tesla_datamart
+version: "1.0.0"
+config-version: 2
+profile: tesla_datamart
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+seeds:
+  tesla_datamart:
+    raw_tesla_reported_figures:
+      +column_types:
+        quarter: varchar
+        measure: varchar
+        model_group: varchar
+        value: bigint
+        approximate: boolean
+        source: varchar
+        accession: varchar
+        filing_url: varchar
+        filed: date
+        evidence: varchar
+
+models:
+  tesla_datamart:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table
